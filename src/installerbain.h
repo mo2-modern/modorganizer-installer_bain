@@ -71,7 +71,7 @@ private:
   const MOBase::IOrganizer* m_MOInfo;
 
   // Indicates if the installer was used:
-  bool m_InstallerUsed;
+  bool m_InstallerUsed{};
 
   // List of options currently installed and being installed:
   QStringList m_PreviousOptions, m_SelectedOptions;
